@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Анализатор и очиститель текста</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Анализатор и очиститель текста</h1>
+
+  <textarea id="sourceText" rows="12" placeholder="Введите или вставьте текст..."></textarea>
+
+  <div class="toolbar">
+    <button id="btnTest">Вставить тестовый текст</button>
+    <button id="btnFind">Найти данные</button>
+    <button id="btnClean">Очистить текст</button>
+  </div>
+
+  <h2>Найденные данные</h2>
+  <div class="results-grid" id="resultsGrid"></div>
+
+  <h2>Очищенный текст</h2>
+  <div id="cleanOutput" class="output-block"></div>
+  <div id="cleanStats" class="stats"></div>
+
+  <h2>Живой поиск с подсветкой</h2>
+  <div class="search-row">
+    <input type="text" id="searchInput" placeholder="Введите строку для поиска...">
+    <label>
+      <input type="checkbox" id="caseSensitive"> Учитывать регистр
+    </label>
+  </div>
+  <div id="matchCounter">Найдено совпадений: 0</div>
+  <div id="previewOutput" class="output-block"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>
